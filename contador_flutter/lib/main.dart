@@ -1,4 +1,6 @@
 import 'package:contador_flutter/screens/home_screen.dart';
+import 'package:contador_flutter/screens/primera_pantalla.dart';
+import 'package:contador_flutter/screens/segona_pantalla.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -13,7 +15,12 @@ class MyApp extends StatelessWidget{
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: '',
-      home: HomeScreen()
+      home: PrimeraPantalla(),
+      //initialRoute: '/',
+      /*routes: {
+        '/':(context)=> PrimeraPantalla(),
+        '/segona':(context)=> SegonaPantalla(),
+      },*/
     );
   }
 }
